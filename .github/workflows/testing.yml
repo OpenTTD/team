@@ -10,20 +10,20 @@ concurrency:
 jobs:
   codeql:
     name: CodeQL
-    uses: OpenTTD/actions/.github/workflows/rw-py-codeql.yml@v7
+    uses: OpenTTD/actions/.github/workflows/rw-py-codeql.yml@v8
     with:
       python-version: 3.15
       source-root: .
 
   flake8:
     name: Flake8
-    uses: OpenTTD/actions/.github/workflows/rw-py-flake8.yml@v7
+    uses: OpenTTD/actions/.github/workflows/rw-py-flake8.yml@v8
     with:
       python-path: request_access
 
   black:
     name: Black
-    uses: OpenTTD/actions/.github/workflows/rw-py-black.yml@v7
+    uses: OpenTTD/actions/.github/workflows/rw-py-black.yml@v8
     with:
       python-version: 3.15
       python-path: request_access
@@ -41,4 +41,4 @@ jobs:
 
     steps:
       - name: Check annotations
-        uses: OpenTTD/actions/annotation-check@v7
+        uses: OpenTTD/actions/annotation-check@v8
